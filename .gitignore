@@ -1,0 +1,10 @@
+# Cached play-by-play JSON (regenerated on demand from the MLB Stats API)
+cache/
+
+# Run logs
+run.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
